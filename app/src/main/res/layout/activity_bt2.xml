@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Bài tập 2 – Custom Dialog - Toast"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="40dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPurple"
+            android:text="Purple Button"
+            android:background="@drawable/btn_purple"
+            android:textColor="#fff"
+            android:layout_marginBottom="10dp"
+            android:padding="16dp"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnBlue"
+            android:text="Blue Button"
+            android:background="@drawable/btn_blue"
+            android:textColor="#fff"
+            android:layout_marginBottom="10dp"
+            android:padding="16dp"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnGreen"
+            android:text="Green Button"
+            android:background="@drawable/btn_green"
+            android:textColor="#fff"
+            android:layout_marginBottom="10dp"
+            android:padding="16dp"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRed"
+            android:text="Red Button"
+            android:background="@drawable/btn_red"
+            android:textColor="#fff"
+            android:layout_marginBottom="30dp"
+            android:padding="16dp"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnShowToast"
+            android:text="Show Custom Toast"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnShowDialog"
+            android:text="Show Custom Dialog"
+            android:padding="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnBackHome"
+            android:text="Quay về Home"
+            android:padding="14dp"
+            android:layout_marginTop="40dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>
